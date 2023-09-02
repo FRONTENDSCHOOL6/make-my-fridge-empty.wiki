@@ -1,1 +1,1 @@
-![header](https://capsule-render.vercel.app/api?type=rounded&color=FFC436&text=5lemental&animation=blink)
+![header](https://capsule-render.vercel.app/api?type=rounded&color=FFC436&text=5lemental&animation=scaleIn)
