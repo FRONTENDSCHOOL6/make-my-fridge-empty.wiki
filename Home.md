@@ -1,6 +1,6 @@
 ![header](https://capsule-render.vercel.app/api?type=cylinder&color=FFC436&text=5lemental&animation=fadeIn)
 
-# 안녕하세요, 멋쟁이사자처럼 프론트엔드스쿨 6기의 5조, 5lemental 입니다.
+## 안녕하세요, 멋쟁이사자처럼 프론트엔드스쿨 6기의 5조, 5lemental 입니다.
 
 | 김민성 | 김다연 | 김성재 | 김희소 |
 |:---:|:---:|:---:|:---:|
