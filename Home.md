@@ -1,1 +1,9 @@
 ![header](https://capsule-render.vercel.app/api?type=cylinder&color=FFC436&text=5lemental&animation=fadeIn)
+
+멋쟁이사자처럼 프론트엔드스쿨 6기의 5조, 5lemental 입니다.
+
+| 김민성 | 김다연 | 김성재 | 김희소 |
+|---|---|---|---|
+|<img width="200" alt="스크린샷 2023-09-03 오전 12 15 03" src="https://github.com/FRONTENDSCHOOL6/5lemental-final/assets/134567470/029feac2-0451-40ed-9a6e-b38facb1fe93">|<img width="200" alt="스크린샷 2023-09-03 오전 12 16 14" src="https://github.com/FRONTENDSCHOOL6/5lemental-final/assets/134567470/0aea1fea-11b2-42a6-9824-33dd0131bfe8">|<img width="200" alt="스크린샷 2023-09-03 오전 12 15 16" src="https://github.com/FRONTENDSCHOOL6/5lemental-final/assets/134567470/846a4fa3-6e6f-4941-90d0-fdb82dadf678">| <img width="200" alt="스크린샷 2023-09-03 오전 12 17 13" src="https://github.com/FRONTENDSCHOOL6/5lemental-final/assets/134567470/f67a9985-7656-4653-b3dc-006a0e14e8c8">
+ |
+| 그냥왕 킹민성 | 오리왕 김다연 | 운동왕 김성재 | 여행왕 김희소 |
