@@ -5,12 +5,12 @@
 
 | 김민성 | 김다연 | 김성재 | 김희소 |
 |:---:|:---:|:---:|:---:|
-|<img width="200" alt="스크린샷 2023-09-03 오전 12 15 03" src="https://github.com/FRONTENDSCHOOL6/5lemental-final/assets/134567470/029feac2-0451-40ed-9a6e-b38facb1fe93">|<img width="200" alt="image" src="https://github.com/FRONTENDSCHOOL6/5lemental-final/assets/134567470/a754e0d2-2bef-45d6-8671-c46a4b2718ee">|<img width="200" alt="스크린샷 2023-09-03 오전 12 15 16" src="https://github.com/FRONTENDSCHOOL6/5lemental-final/assets/134567470/9ed634bd-801a-4cd0-93db-43dc6d6c2821">|<img width="200" alt="스크린샷 2023-09-03 오전 12 17 13" src="https://github.com/FRONTENDSCHOOL6/5lemental-final/assets/134567470/f67a9985-7656-4653-b3dc-006a0e14e8c8">|
+|<img width="200" alt="스크린샷 2023-09-03 오전 12 15 03" src="https://github.com/FRONTENDSCHOOL6/5lemental-final/assets/134567470/029feac2-0451-40ed-9a6e-b38facb1fe93">|<img width="200" alt="스크린샷 2023-09-03 오후 5 39 01" src="https://github.com/FRONTENDSCHOOL6/5lemental-final/assets/134567470/b6ea7faf-e3f6-46dc-ba0e-3ab9372dc39a">|<img width="200" alt="스크린샷 2023-09-03 오전 12 15 16" src="https://github.com/FRONTENDSCHOOL6/5lemental-final/assets/134567470/9ed634bd-801a-4cd0-93db-43dc6d6c2821">|<img width="200" alt="스크린샷 2023-09-03 오전 12 17 13" src="https://github.com/FRONTENDSCHOOL6/5lemental-final/assets/134567470/f67a9985-7656-4653-b3dc-006a0e14e8c8">|
 | 그냥왕 킹민성| 긍정왕 김다연 | 운동왕 김성재 | 여행왕 김희소 |
 
 
 # Project Convention
-### <details>
+<details>
 <summary>Code Convention</summary>
 
 - 띄워쓰기 2칸 = 1tab = tabsize
@@ -48,8 +48,22 @@ checkNumber()
 - 객체 : 중괄호 안쪽에 공백을 추가하여 작성
 </details>
 <details>
-<summary>### Commit Convention</summary>
+<summary>Commit Convention</summary>
 
-456
+- Commit Type(Gitmoji 확장프로그램 사용)
+|종류(type)|설명(Description)|
+|:---|:---|
+|✨ [new features]|기능 및 코드 추가|
+|🔥 [remove]|기능 및 코드 제거|
+|🎨 [styling]|코드 스타일링|
+|➕ [add]|파일 추가|
+|➖ [remove]|파일 제거|
+|🏗️ [structure]|프로젝트 구조 변경|
+|🐛 [fix]|버그 수정|
+|🚑 [hotfix]|치명적인 버그 수정|
+|♻️ [refactor]|코드 리팩토링|
+|📝 [doc]|문서 작성 및 편집|
+|🎉 [init]|초기 커밋|
+|🚀 [deploy]|프로젝트 배포|
 
 </details>
