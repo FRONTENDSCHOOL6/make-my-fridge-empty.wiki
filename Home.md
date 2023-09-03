@@ -52,5 +52,23 @@ checkNumber()
 
 - Commit Type(Gitmoji 확장프로그램 사용)
 
+|종류(type)|설명(Description)|
+|:---|:------|
+|✨ [new features]|기능 및 코드 추가|
+|🔥 [remove]|기능 및 코드 제거|
+|🎨 [styling]|코드 스타일링|
+|➕ [add]|파일 추가|
+|➖ [remove]|파일 제거|
+|🏗️ [structure]|프로젝트 구조 변경|
+|🐛 [fix]|버그 수정|
+|🚑 [hotfix]|치명적인 버그 수정|
+|♻️ [refactor]|코드 리팩토링|
+|📝 [doc]|문서 작성 및 편집|
+|🎉 [init]|초기 커밋|
+|🚀 [deploy]|프로젝트 배포|
+
+- 커밋 메시지를 너무 길게 작성하지 말 것
+  - 핵심 내용을 요약하여 1~2 줄로 작성
+  - 남겨야 할 메시지가 많을 경우 git issue 사용
 
 </details>
