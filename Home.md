@@ -14,7 +14,8 @@
 <summary>더보기</summary>
 
 123
-
+</details>
+<details>
 <summary>더보기</summary>
 
 456
