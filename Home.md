@@ -11,25 +11,44 @@
 
 # Project Convention
 <details>
-<summary>Code Convention</summary>
+<summary>### Code Convention</summary>
 
-1. 띄워쓰기 2칸 = 1tab = tabsize
-2. 따옴표 : 작은따옴표로 통일
-3. 파일 이름
-  1. Component 파일명 : PascalCase
-  2. Non-Component 파일명/속성명/변수명/컴포넌트 내 함수명 : camelCase
-4. 함수 이름은 동사+명사 의 형태로 표현<br/>
+- 띄워쓰기 2칸 = 1tab = tabsize
+- 따옴표 : 작은따옴표로 통일
+- 파일 이름
+  - Component 파일명 : PascalCase
+  - Non-Component 파일명/속성명/변수명/컴포넌트 내 함수명 : camelCase
+- 함수 이름은 동사+명사 의 형태로 표현<br/>
 ```js
 isNumber()
 getNumber()
 checkNumber()
 ```
+- 변수
+  - var 사용 금지
+  - let, const만 사용
+- 설명이 필요한 기능들에 주석 작성하고 기능 구현 완료시 **“주석 삭제하기”**
+  - Better Comment 확장 프로그램 사용
+```js
+// 기본 주석 - 자유롭게 작성
 
-1. 객체, 배열 : 마지막 요소 뒤에 쉼표 넣기. 단, 한 줄로 작성한 경우에는 제외한다.
-1. 객체 : 중괄호 안쪽에 공백을 추가하여 작성
+// ? 의견을 묻는 주석 예시입니다.
+→ 의견을 구해야하거나, 피드백을 구하려할때 사용해주세요
+
+// ! 주의해주세요
+→ 신경 쓸 부분이나 중요한 이야기가 있을 때 사용해주세요
+
+
+** 모든 주석은 기능 구현 중일때에만 작성, 전달 => 기능 구현 완료시 주석 삭제
+```
+- if문 사용시 else if 는 사용을 자제 => 가능하다면 삼항연산자로 작성
+- async, await를 기본적으로 사용
+  - 프로미스를 사용할 때는 반드시 주석에 표시 →Better Comment 의 * 기호 사용
+- 객체, 배열 : 마지막 요소 뒤에 쉼표 넣기. 단, 한 줄로 작성한 경우에는 제외한다.
+- 객체 : 중괄호 안쪽에 공백을 추가하여 작성
 </details>
 <details>
-<summary>Commit Convention</summary>
+<summary>### Commit Convention</summary>
 
 456
 
