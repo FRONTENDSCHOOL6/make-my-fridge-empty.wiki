@@ -11,7 +11,7 @@
 
 # Project Convention
 <details>
-<summary>### Code Convention</summary>
+### <summary>Code Convention</summary>
 
 - 띄워쓰기 2칸 = 1tab = tabsize
 - 따옴표 : 작은따옴표로 통일
