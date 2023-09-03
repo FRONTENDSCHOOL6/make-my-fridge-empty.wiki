@@ -14,11 +14,11 @@
 <summary>Code Convention</summary>
 
 1. 띄워쓰기 2칸 = 1tab = tabsize
-1. 따옴표 : 작은따옴표로 통일
-1. 파일 이름
-  - Component 파일명 : PascalCase
-  - Non-Component 파일명/속성명/변수명/컴포넌트 내 함수명 : camelCase
-1. 함수 이름은 동사+명사 의 형태로 표현<br/>
+2. 따옴표 : 작은따옴표로 통일
+3. 파일 이름
+  1. Component 파일명 : PascalCase
+  2. Non-Component 파일명/속성명/변수명/컴포넌트 내 함수명 : camelCase
+4. 함수 이름은 동사+명사 의 형태로 표현<br/>
 ```js
 isNumber()
 getNumber()
