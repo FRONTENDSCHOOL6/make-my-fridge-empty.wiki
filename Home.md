@@ -9,12 +9,13 @@
 | 그냥왕 킹민성| 긍정왕 김다연 | 운동왕 김성재 | 여행왕 김희소 |
 
 
-#Project Convention
+# Project Convention
 <details>
 <summary>Code Convention</summary>
-
-- 들여쓰기 : 2칸 (단, switchCase 문 일 때는 3칸)
-- 따옴표 : 작은따옴표
+- 띄워쓰기 2칸 = 1tab = tabsize
+- 따옴표 : 작은따옴표로 통일
+- 파일 이름
+-- onn
 - 객체, 배열 : 마지막 요소 뒤에 쉼표 넣기. 단, 한 줄로 작성한 경우에는 제외한다.
 - 객체 : 중괄호 안쪽에 공백을 추가하여 작성
 </details>
