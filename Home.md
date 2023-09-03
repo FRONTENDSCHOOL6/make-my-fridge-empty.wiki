@@ -11,12 +11,15 @@
 
 
 <details>
-<summary>더보기</summary>
+<summary>Code Convention</summary>
 
-123
+- 들여쓰기 : 2칸 (단, switchCase 문 일 때는 3칸)
+- 따옴표 : 작은따옴표
+- 객체, 배열 : 마지막 요소 뒤에 쉼표 넣기. 단, 한 줄로 작성한 경우에는 제외한다.
+- 객체 : 중괄호 안쪽에 공백을 추가하여 작성
 </details>
 <details>
-<summary>더보기</summary>
+<summary>Commit Convention</summary>
 
 456
 
