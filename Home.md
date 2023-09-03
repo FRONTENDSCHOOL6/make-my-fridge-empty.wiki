@@ -13,12 +13,19 @@
 <details>
 <summary>Code Convention</summary>
 
-- 띄워쓰기 2칸 = 1tab = tabsize
-- 따옴표 : 작은따옴표로 통일
-- 파일 이름
-  - Component 파일명 : Pascal Case
-- 객체, 배열 : 마지막 요소 뒤에 쉼표 넣기. 단, 한 줄로 작성한 경우에는 제외한다.
-- 객체 : 중괄호 안쪽에 공백을 추가하여 작성
+1. 띄워쓰기 2칸 = 1tab = tabsize
+1. 따옴표 : 작은따옴표로 통일
+1. 파일 이름
+  1. Component 파일명 : PascalCase
+  2. Non-Component 파일명/속성명/변수명/컴포넌트 내 함수명 : camelCase
+1. 함수 이름은 동사+명사 의 형태로 표현
+`
+isNumber()
+getNumber()
+checkNumber()
+`
+1. 객체, 배열 : 마지막 요소 뒤에 쉼표 넣기. 단, 한 줄로 작성한 경우에는 제외한다.
+1. 객체 : 중괄호 안쪽에 공백을 추가하여 작성
 </details>
 <details>
 <summary>Commit Convention</summary>
