@@ -15,6 +15,9 @@
 
 - 띄워쓰기 2칸 = 1tab = tabsize
 - 따옴표 : 작은따옴표로 통일
+- 브랜치 이름
+  - 브랜치명은 현재 개발하고있는 component 또는 page 명으로 작성
+  - 브랜치명은 Kebab Case 로 작성
 - 파일 이름
   - Component 파일명 : PascalCase
   - Non-Component 파일명/속성명/변수명/컴포넌트 내 함수명 : camelCase
