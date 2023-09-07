@@ -56,7 +56,7 @@ checkNumber()
 - Commit Type(Gitmoji 확장프로그램 사용)
 
 - 아래 표에서 알맞은 이모지와 뜻을 확인하고 커밋 메세지를 작성합니다.
-  - 커멧 메세지 작성 예시 : 🎉 초기 Settings 완료
+  - 커밋 메세지 작성 예시 : 🎉 초기 Settings 완료
 
 |종류(type)|설명(Description)|
 |:---|:------|
