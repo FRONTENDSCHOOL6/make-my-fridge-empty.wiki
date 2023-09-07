@@ -78,3 +78,26 @@ checkNumber()
   - 남겨야 할 메시지가 많을 경우 git issue 사용
 
 </details>
+
+<details>
+<summary>Git Guideline</summary>
+
+### 1. Pull Request Guildeline
+
+- 제목의 대괄호 안은 add, modify, delete, refactor 로 크게 구분한다.
+- 제목에는 컴포넌트명과, PR 되는 내용을 요약하여 작성한다.
+- 제목은 명사형으로 작성한다. (예: 토글 기능 추가, 로고 이미지 삭제)
+- 내용에는 추가/변경/삭제 되는 내용을 최대한 상세하게 작성한다.
+- 필요한 경우, 스크린샷을 첨부한다.
+
+|[add] InputBox 의 JSX 마크업 추가|
+|:---|
+|input box 컴포넌트에 해당하는 JSX 마크업 추가하였습니다.|
+
+### 2. Git Project Guildeline
+
+- 제목은 [이름] 브랜치명 or 컴포넌트명 or 파일명 을 포함하여 형식에 맞춰 작성한다.
+- 예: [다연] input-box 컴포넌트 구현
+- 내용에 구현 내용, 스크린샷을 첨부하고 issue 를 닫는다.
+
+</details>
