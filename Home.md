@@ -97,8 +97,9 @@ checkNumber()
 
 ### 2. Git Project Guildeline
 
-- 제목은 [이름] 브랜치명 or 컴포넌트명 or 파일명 을 포함하여 형식에 맞춰 작성한다.
+- 개발 관련 Task 작성 시, 제목은 [이름] 브랜치명 or 컴포넌트명 or 파일명 을 포함하여 형식에 맞춰 작성한다.
 - 예: [다연] input-box 컴포넌트 구현
+- Task 시작일에 맞는 milestone 을 선택한다.
 - 내용에 구현 내용, 스크린샷을 첨부하고 issue 를 닫는다.
 
 </details>
