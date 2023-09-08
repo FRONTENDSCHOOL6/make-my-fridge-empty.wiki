@@ -64,9 +64,11 @@ checkNumber()
 |:---|:------|
 |✨ feat|기능 및 코드 추가|
 |🔥 remove|기능 및 코드 제거|
+|💎 modify|기능 및 코드 수정|
 |🎨 styling|코드 스타일링|
 |➕ add|파일 추가|
 |➖ remove|파일 제거|
+|📦 move|파일 이동|
 |🏗️ structure|프로젝트 구조 변경|
 |🐛 fix|버그 수정|
 |🚑 hotfix|치명적인 버그 수정|
