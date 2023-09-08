@@ -86,6 +86,7 @@ checkNumber()
 
 ### 1. Pull Request Guildeline
 
+- develop 브랜치로만 PR 한다.
 - 제목의 대괄호 안은 add, modify, delete, refactor 로 크게 구분한다.
 - 제목에는 컴포넌트명과, PR 되는 내용을 요약하여 작성한다.
 - 제목은 명사형으로 작성한다. (예: 토글 기능 추가, 로고 이미지 삭제)
