@@ -49,6 +49,7 @@ checkNumber()
   - 프로미스를 사용할 때는 반드시 주석에 표시 →Better Comment 의 * 기호 사용
 - 객체, 배열 : 마지막 요소 뒤에 쉼표 넣기. 단, 한 줄로 작성한 경우에는 제외한다.
 - 객체 : 중괄호 안쪽에 공백을 추가하여 작성
+- Tailwindcss: module.css 작성 시, 선택자 (:after, :before, :hover 등) 를 사용하여 스타일링 하는 경우, 개행하여 작성한다.
 </details>
 <details>
 <summary>Commit Convention</summary>
