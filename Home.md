@@ -87,7 +87,7 @@ checkNumber()
 <details>
 <summary>Git Guideline</summary>
 
-### 1. Pull Request Guildeline
+### 1. Pull Request Guideline
 
 - develop 브랜치로만 PR 한다.
 - 제목의 대괄호 안은 add, modify, delete, refactor 로 크게 구분한다.
@@ -101,7 +101,7 @@ checkNumber()
 |:---|
 |input box 컴포넌트에 해당하는 마크업 추가하였습니다. <br> - 미구현 사항: 스타일링, props 전달|
 
-### 2. Git Project Guildeline
+### 2. Git Project Guideline
 
 - 개발 관련 Task 작성 시, 제목은 [이름] 브랜치명 or 컴포넌트명 or 파일명 을 포함하여 형식에 맞춰 작성한다.
 - 예: [다연] input-box 컴포넌트 구현
